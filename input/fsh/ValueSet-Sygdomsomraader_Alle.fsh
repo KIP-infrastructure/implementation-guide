@@ -4,7 +4,7 @@ Description: "Alle Sygdomsområder i KIP"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2023-05-10T00:00:00+02:00"
+* ^date = "2026-12-03T00:00:00+02:00"
 
 * Sygdomsomraader#ald "ALD"
 * Sygdomsomraader#cll "CLL"
