@@ -27,7 +27,7 @@ jobs:
     name: Transpile IG
     if: ${{ github.event_name == 'pull_request' }}
     runs-on: ubuntu-latest
-    container: ghcr.io/trifork/ig-publisher@sha256:484eee9ddf3bb17f190ed4b59d33e2cb59ba210f808ab4d05fa15e667ae25462 # 3.0.1
+    container: ghcr.io/trifork/ig-publisher@sha256:afa2a422ba2888b0dc593ffcb23610203b90049e5e1a12beae5ee2f9185645d0 # 3.0.9
     permissions:
       contents: read
 
@@ -66,7 +66,7 @@ jobs:
     # A release is defined as a tag pushed to main
     if: ${{ github.event_name == 'push' && github.ref_type == 'tag' }}
     runs-on: ubuntu-latest
-    container: ghcr.io/trifork/ig-publisher@sha256:484eee9ddf3bb17f190ed4b59d33e2cb59ba210f808ab4d05fa15e667ae25462 # 3.0.1
+    container: ghcr.io/trifork/ig-publisher@sha256:afa2a422ba2888b0dc593ffcb23610203b90049e5e1a12beae5ee2f9185645d0 # 3.0.9
     permissions:
       contents: read
 
