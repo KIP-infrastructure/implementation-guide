@@ -8,5 +8,5 @@ Description: "Alle Sygdomsområder i KIP vedr. ortopædkirurgi"
 
 * Sygdomsomraader#dhr "DHR"
 * Sygdomsomraader#dkr "DKR"
-* Sygdomsomraader#dkrr "DKRR"
+* Sygdomsomraader#dksr "DKSR"
 * Sygdomsomraader#dsr "DSR"
