@@ -4,7 +4,7 @@ Description: "Sygdomsområder i KIP"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2023-05-10T00:00:00+02:00"
+* ^date = "2026-12-03T00:00:00+02:00"
 * ^contact[0].telecom[0].system = #url
 * ^contact[0].telecom[0].value = "https://rkkp.dk/"
 * ^content = #complete
@@ -44,6 +44,15 @@ Description: "Sygdomsområder i KIP"
 * #dhr "DHR" "Dansk Hoftealloplastik Register"
 * #dkr "DKR" "Dansk Knæalloplastik Register"
 * #dkrr "DKRR" "Dansk Korsbåndsregister"
+  * ^property[0].code = #comment
+  * ^property[=].valueString = "Erstattet af dksr (Dansk Korsbånd og Skade Register) pr. 1. januar 2027"
+  * ^property[+].code = #effectiveDate
+  * ^property[=].valueDateTime = "2027-01-01T00:00:00+01:00"
+  * ^property[+].code = #status
+  * ^property[=].valueCode = #retired
+  * ^property[+].code = #inactive
+  * ^property[=].valueBoolean = true
+* #dksr "DKSR" "Dansk Korsbånd og Skade Register"
 * #dmpn "DMPN" "Dansk Database for Kroniske Myeloproliferative Neoplasier"
 * #dnsl "DNSL" "Dansk Nefrologisk Selskabs Landsregister"
 * #dpd "DPD" "Dansk Palliativ Database"
