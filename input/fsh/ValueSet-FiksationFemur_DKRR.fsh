@@ -3,6 +3,7 @@ Title: "Fiksation, Femur (DKRR)"
 Description: "Fiksation, Femur (DKRR)"
 
 * ^status = #active
+* ^version = "2.27.0"
 * ^publisher = "RKKP"
 * ^date = "2026-10-27T00:00:00+02:00"
 
