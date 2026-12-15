@@ -4,12 +4,15 @@ Description: "Komponent - femur (DKR) revision"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2025-03-04T00:00:00+02:00"
+* ^date = "2026-12-15T00:00:00+01:00"
 
 // Arthrosurface
 * KneeJointArthroplastyComponent#arthrosurface_hemicap "Arthrosurface: HemiCAP"
 * KneeJointArthroplastyComponent#arthrosurface_hemicap_pf "Arthrosurface: Hemicap PF"
 * KneeJointArthroplastyComponent#arthrosurface_unicap "Arthrosurface: Unicap"
+
+// Envios
+* KneeJointArthroplastyComponent#envios_physica_zuk "Envios: Physica ZUK"
 
 // Episurf Medical
 * KneeJointArthroplastyComponent#episealer_condyle_solo "Episurf Medical: Episealer Condyle Solo"
