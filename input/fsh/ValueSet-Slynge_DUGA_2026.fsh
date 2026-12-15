@@ -4,7 +4,7 @@ Description: "Slynge (DUGA) 2026"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2026-12-01T00:00:00+02:00"
+* ^date = "2026-12-01T00:00:00+01:00"
 
 
 * SlyngeDUGACS#TVTExact "TVT Exact (tidligere Johnson & Johnson)"
