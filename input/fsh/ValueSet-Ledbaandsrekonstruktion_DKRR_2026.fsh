@@ -4,7 +4,7 @@ Description: "Ledbåndsrekonstruktioner (DKRR) 2026"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2026-12-14T00:00:00+02:00"
+* ^date = "2026-12-14T00:00:00+01:00"
 
 * AnatomicalLocations#pcl "PCL"
 * AnatomicalLocations#mcl "MCL"
