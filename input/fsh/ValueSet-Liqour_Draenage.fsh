@@ -4,8 +4,10 @@ Description: "Liqour drænage"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2026-09-07T00:00:00+02:00"
+* ^date = "2026-12-14T00:00:00+01:00"
 
-// * LiquorDrain#VentricularDrain "Ventrikulært dræn"
-// * LiquorDrain#PermanentShunt "Permanent dræn"
-// * LiquorDrain#LumbarDrain "Lumbalt dræn"
+* LiquorDrain#VentricularDrain "Ventrikulært dræn"
+* LiquorDrain#PermanentShunt "Permanent dræn"
+* LiquorDrain#LumbarDrain "Lumbalt dræn"
+
+
