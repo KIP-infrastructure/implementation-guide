@@ -4,11 +4,11 @@ Description: "Lokal blødning fundet i forbindelse med billeddiagnostisk unders�
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2022-09-02T00:00:00+02:00"
+* ^date = "2026-12-15T00:00:00+01:00"
 
 * BleedingStroke#hi_1 "HI 1"
 * BleedingStroke#hi_2 "HI 2"
 * BleedingStroke#ph_1 "PH 1"
 * BleedingStroke#ph_2 "PH 2"
-// * BleedingStroke#sah "SAH"
-// * BleedingStroke#benhanloeb "Behandlingskrævende blødning ved indstikssted"
+* BleedingStroke#sah "SAH"
+* BleedingStroke#benhanloeb "Behandlingskrævende blødning ved indstikssted"
