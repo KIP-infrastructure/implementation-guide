@@ -4,7 +4,7 @@ Description: "Knee joint arthroplasty - components"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2025-03-04T00:00:00+02:00"
+* ^date = "2026-12-15T00:00:00+01:00"
 * ^contact[0].telecom[0].system = #url
 * ^contact[0].telecom[0].value = "https://www.rkkp.dk/"
 * ^content = #complete

@@ -4,7 +4,7 @@ Description: "Komponent - tibia (DKR) revision"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2025-03-04T00:00:00+02:00"
+* ^date = "2026-12-15T00:00:00+01:00"
 
 // Envios
 * KneeJointArthroplastyComponent#envios_physica_zuk "Envios: Physica ZUK"
