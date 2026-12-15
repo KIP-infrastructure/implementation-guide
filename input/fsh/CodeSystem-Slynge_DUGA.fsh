@@ -5,7 +5,7 @@ Description: "Slynge - Urogynækologi (DUGA)"
 
 * ^status = #active
 * ^publisher = "RKKP"
-* ^date = "2024-02-14T00:00:00+02:00"
+* ^date = "2026-12-01T00:00:00+01:00"
 * ^contact[0].telecom[0].system = #url
 * ^contact[0].telecom[0].value = "https://www.rkkp.dk/"
 * ^content = #complete
@@ -34,3 +34,4 @@ Description: "Slynge - Urogynækologi (DUGA)"
 * #BostonScientific "Boston Scientific" "Boston Scientific"
 * #Cousin "Cousin" "Cousin"
 * #johnson&johnson "Johnson & Johnson" "Johnson & Johnson"
+* #TVTExact "TVT Exact (tidligere Johnson & Johnson)" "TVT Exact (tidligere Johnson & Johnson)"
